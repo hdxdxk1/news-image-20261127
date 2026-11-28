@@ -1,0 +1,70 @@
+{
+  "regions": [
+    {
+      "id": "middle-east",
+      "index": 0,
+      "name": "MIDDLE EAST",
+      "story_count": 4
+    },
+    {
+      "id": "ukraine-russia",
+      "index": 1,
+      "name": "UKRAINE & RUSSIA",
+      "story_count": 4
+    },
+    {
+      "id": "united-states",
+      "index": 2,
+      "name": "UNITED STATES",
+      "story_count": 4
+    },
+    {
+      "id": "europe",
+      "index": 3,
+      "name": "EUROPE",
+      "story_count": 4
+    },
+    {
+      "id": "asia-pacific",
+      "index": 4,
+      "name": "ASIA-PACIFIC",
+      "story_count": 3
+    },
+    {
+      "id": "south-asia",
+      "index": 5,
+      "name": "SOUTH ASIA",
+      "story_count": 3
+    },
+    {
+      "id": "africa",
+      "index": 6,
+      "name": "AFRICA",
+      "story_count": 3
+    },
+    {
+      "id": "oceania",
+      "index": 7,
+      "name": "OCEANIA",
+      "story_count": 3
+    },
+    {
+      "id": "latin-america",
+      "index": 8,
+      "name": "LATIN AMERICA",
+      "story_count": 3
+    },
+    {
+      "id": "sport-culture",
+      "index": 9,
+      "name": "SPORT & CULTURE",
+      "story_count": 3
+    },
+    {
+      "id": "faith-markets-tech",
+      "index": 10,
+      "name": "FAITH, MARKETS & TECH",
+      "story_count": 3
+    }
+  ]
+}

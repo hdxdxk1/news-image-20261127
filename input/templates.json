@@ -1,0 +1,45 @@
+{
+  "colours": {
+    "ink": [
+      17,
+      24,
+      39
+    ],
+    "muted": [
+      55,
+      65,
+      81
+    ],
+    "navy": [
+      15,
+      42,
+      68
+    ],
+    "panel": [
+      232,
+      237,
+      242
+    ],
+    "paper": [
+      255,
+      255,
+      255
+    ],
+    "red": [
+      185,
+      28,
+      28
+    ]
+  },
+  "columns": 3,
+  "font": "embedded 3x5 bitmap font in main.py; no system or network fonts",
+  "format": "png",
+  "masthead": {
+    "date": "FRIDAY, 27 NOVEMBER 2026",
+    "title": "THE WORLD IN ONE DAY"
+  },
+  "size": [
+    1024,
+    1024
+  ]
+}
